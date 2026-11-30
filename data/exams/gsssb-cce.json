@@ -1,0 +1,55 @@
+{
+  "id": "gsssb-cce",
+  "name": "જી.એસ.એસ.એસ.બી. સી.સી.ઈ. (GSSSB CCE)",
+  "nameEn": "GSSSB CCE",
+  "patternStatus": "custom",
+  "patternSource": null,
+  "language": "gu",
+  "totalQuestions": 30,
+  "durationMinutes": 30,
+  "totalMarks": 30,
+  "positiveMarks": 1,
+  "negativeMarks": 0.25,
+  "shuffleQuestions": true,
+  "questionBanks": [
+    "*"
+  ],
+  "distribution": [
+    {
+      "subject": "reasoning",
+      "questions": 6
+    },
+    {
+      "subject": "maths",
+      "questions": 6
+    },
+    {
+      "subject": "polity",
+      "questions": 4
+    },
+    {
+      "subject": "gujarat-history",
+      "questions": 3
+    },
+    {
+      "subject": "gujarat-geography",
+      "questions": 3
+    },
+    {
+      "subject": "indian-history",
+      "questions": 2
+    },
+    {
+      "subject": "indian-geography",
+      "questions": 2
+    },
+    {
+      "subject": "current-affairs",
+      "questions": 2
+    },
+    {
+      "subject": "gk",
+      "questions": 2
+    }
+  ]
+}

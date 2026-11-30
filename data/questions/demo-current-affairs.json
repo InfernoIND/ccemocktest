@@ -1,0 +1,115 @@
+{
+  "bankId": "demo-current-affairs",
+  "title": "ડેમો પ્રશ્નો — વર્તમાન પ્રવાહો",
+  "subject": "current-affairs",
+  "questions": [
+    {
+      "id": "demo-current-affairs-001",
+      "question": "ચંદ્રયાન-૩ નું લેન્ડર ચંદ્ર પર કઈ તારીખે ઊતર્યું?",
+      "questionEn": "On which date did the Chandrayaan-3 lander land on the Moon?",
+      "options": [
+        "૧૪ જુલાઈ ૨૦૨૩",
+        "૨૩ ઑગસ્ટ ૨૦૨૩",
+        "૨ સપ્ટેમ્બર ૨૦૨૩",
+        "૨૨ ઑક્ટોબર ૨૦૨૩"
+      ],
+      "correctAnswer": "B",
+      "subject": "current-affairs",
+      "topic": "અવકાશ (૨૦૨૩)",
+      "difficulty": "easy",
+      "explanation": "વિક્રમ લેન્ડર ૨૩ ઑગસ્ટ ૨૦૨૩ ના રોજ ઊતર્યું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ISRO",
+      "demo": true
+    },
+    {
+      "id": "demo-current-affairs-002",
+      "question": "૨૦૨૩ નું G20 નેતાઓનું શિખર સંમેલન કયા શહેરમાં યોજાયું?",
+      "questionEn": "Which city hosted the 2023 G20 Leaders’ Summit?",
+      "options": [
+        "નવી દિલ્હી",
+        "મુંબઈ",
+        "બાલી",
+        "રિયો ડી જાનેરો"
+      ],
+      "correctAnswer": "A",
+      "subject": "current-affairs",
+      "topic": "શિખર સંમેલન (૨૦૨૩)",
+      "difficulty": "easy",
+      "explanation": "સપ્ટેમ્બર ૨૦૨૩ માં નવી દિલ્હીમાં યોજાયું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: G20 ભારત અધ્યક્ષતા",
+      "demo": true
+    },
+    {
+      "id": "demo-current-affairs-003",
+      "question": "પેરિસ ઓલિમ્પિક ૨૦૨૪ માં નીરજ ચોપરાએ ભાલા ફેંકમાં કયો ચંદ્રક જીત્યો?",
+      "questionEn": "Which medal did Neeraj Chopra win in javelin at Paris 2024?",
+      "options": [
+        "સુવર્ણ",
+        "કાંસ્ય",
+        "રજત",
+        "ચંદ્રક મળ્યો નહીં"
+      ],
+      "correctAnswer": "C",
+      "subject": "current-affairs",
+      "topic": "રમતગમત (૨૦૨૪)",
+      "difficulty": "medium",
+      "explanation": "પેરિસ ૨૦૨૪ માં નીરજ ચોપરાએ રજત ચંદ્રક જીત્યો.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: Olympics.com",
+      "demo": true
+    },
+    {
+      "id": "demo-current-affairs-004",
+      "question": "સૂર્યના અભ્યાસ માટેનું ભારતનું પ્રથમ અવકાશ મિશન કયું છે?",
+      "questionEn": "Which is India’s first space mission to study the Sun?",
+      "options": [
+        "મંગળયાન",
+        "ગગનયાન",
+        "એસ્ટ્રોસેટ",
+        "આદિત્ય-L1"
+      ],
+      "correctAnswer": "D",
+      "subject": "current-affairs",
+      "topic": "અવકાશ (૨૦૨૩)",
+      "difficulty": "easy",
+      "explanation": "આદિત્ય-L1 સપ્ટેમ્બર ૨૦૨૩ માં પ્રક્ષેપિત થયું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ISRO",
+      "demo": true
+    },
+    {
+      "id": "demo-current-affairs-005",
+      "question": "૨૦૨૪ નો પુરુષોનો T20 ક્રિકેટ વર્લ્ડ કપ કયા દેશે જીત્યો?",
+      "questionEn": "Which country won the 2024 Men’s T20 World Cup?",
+      "options": [
+        "દક્ષિણ આફ્રિકા",
+        "ભારત",
+        "ઑસ્ટ્રેલિયા",
+        "ઇંગ્લેન્ડ"
+      ],
+      "correctAnswer": "B",
+      "subject": "current-affairs",
+      "topic": "રમતગમત (૨૦૨૪)",
+      "difficulty": "easy",
+      "explanation": "જૂન ૨૦૨૪ ની ફાઇનલમાં ભારતે દક્ષિણ આફ્રિકાને હરાવ્યું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ICC",
+      "demo": true
+    },
+    {
+      "id": "demo-current-affairs-006",
+      "question": "૨૦૨૩ નો પુરુષોનો એકદિવસીય ક્રિકેટ વર્લ્ડ કપ કયા દેશે જીત્યો?",
+      "questionEn": "Which country won the 2023 Men’s ODI World Cup?",
+      "options": [
+        "ઑસ્ટ્રેલિયા",
+        "ભારત",
+        "ન્યૂઝીલેન્ડ",
+        "ઇંગ્લેન્ડ"
+      ],
+      "correctAnswer": "A",
+      "subject": "current-affairs",
+      "topic": "રમતગમત (૨૦૨૩)",
+      "difficulty": "medium",
+      "explanation": "અમદાવાદમાં રમાયેલી ફાઇનલમાં ઑસ્ટ્રેલિયાએ ભારતને હરાવ્યું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ICC",
+      "demo": true
+    }
+  ]
+}

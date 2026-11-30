@@ -1,0 +1,23 @@
+{
+  "exams": [
+    "police-constable.json",
+    "psi.json",
+    "talati.json",
+    "gsssb-cce.json",
+    "junior-clerk.json",
+    "senior-clerk.json",
+    "gpsc.json",
+    "ssc.json"
+  ],
+  "questionBanks": [
+    "demo-maths.json",
+    "demo-reasoning.json",
+    "demo-polity.json",
+    "demo-indian-history.json",
+    "demo-gujarat-history.json",
+    "demo-indian-geography.json",
+    "demo-gujarat-geography.json",
+    "demo-gk.json",
+    "demo-current-affairs.json"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "bankId": "demo-gujarat-history",
+  "title": "ડેમો પ્રશ્નો — ગુજરાતનો ઇતિહાસ",
+  "subject": "gujarat-history",
+  "questions": [
+    {
+      "id": "demo-gujarat-history-001",
+      "question": "ગુજરાત રાજ્યની સ્થાપના કઈ તારીખે થઈ?",
+      "questionEn": "On which date was the State of Gujarat formed?",
+      "options": [
+        "૧ મે ૧૯૬૦",
+        "૧ નવેમ્બર ૧૯૫૬",
+        "૧૫ ઑગસ્ટ ૧૯૪૭",
+        "૨૬ જાન્યુઆરી ૧૯૫૦"
+      ],
+      "correctAnswer": "A",
+      "subject": "gujarat-history",
+      "topic": "રાજ્ય સ્થાપના",
+      "difficulty": "easy",
+      "explanation": "૧ મે ૧૯૬૦ ના રોજ દ્વિભાષી મુંબઈ રાજ્યમાંથી ગુજરાત અલગ થયું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: મુંબઈ પુનર્રચના અધિનિયમ, ૧૯૬૦",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-history-002",
+      "question": "ગુજરાતના પ્રથમ મુખ્યમંત્રી કોણ હતા?",
+      "questionEn": "Who was the first Chief Minister of Gujarat?",
+      "options": [
+        "બળવંતરાય મહેતા",
+        "ડૉ. જીવરાજ મહેતા",
+        "હિતેન્દ્ર દેસાઈ",
+        "મોરારજી દેસાઈ"
+      ],
+      "correctAnswer": "B",
+      "subject": "gujarat-history",
+      "topic": "આધુનિક ગુજરાત",
+      "difficulty": "easy",
+      "explanation": "ડૉ. જીવરાજ મહેતા ગુજરાતના પ્રથમ મુખ્યમંત્રી હતા.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાત વિધાનસભાનો ઇતિહાસ",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-history-003",
+      "question": "દાંડીકૂચ કઈ તારીખે શરૂ થઈ હતી?",
+      "questionEn": "On which date did the Dandi March begin?",
+      "options": [
+        "૬ એપ્રિલ ૧૯૩૦",
+        "૨૬ જાન્યુઆરી ૧૯૩૦",
+        "૧૨ માર્ચ ૧૯૩૦",
+        "૯ ઑગસ્ટ ૧૯૪૨"
+      ],
+      "correctAnswer": "C",
+      "subject": "gujarat-history",
+      "topic": "સ્વાતંત્ર્ય ચળવળ",
+      "difficulty": "easy",
+      "explanation": "ગાંધીજીએ ૧૨ માર્ચ ૧૯૩૦ ના રોજ સાબરમતી આશ્રમથી કૂચ શરૂ કરી; ૬ એપ્રિલે દાંડીમાં મીઠાનો કાયદો તોડ્યો.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: શાળા ઇતિહાસ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-history-004",
+      "question": "૧૪૧૧ માં અમદાવાદ શહેરની સ્થાપના કોણે કરી?",
+      "questionEn": "Who founded the city of Ahmedabad in 1411?",
+      "options": [
+        "મહમૂદ બેગડો",
+        "કર્ણદેવ",
+        "સિદ્ધરાજ જયસિંહ",
+        "અહમદશાહ"
+      ],
+      "correctAnswer": "D",
+      "subject": "gujarat-history",
+      "topic": "સલ્તનત યુગ",
+      "difficulty": "easy",
+      "explanation": "સુલતાન અહમદશાહે ૧૪૧૧ માં અમદાવાદ વસાવ્યું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાતનો ઇતિહાસ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-history-005",
+      "question": "ગુજરાતમાં સોલંકી વંશના સ્થાપક કોણ હતા?",
+      "questionEn": "Who founded the Solanki dynasty in Gujarat?",
+      "options": [
+        "ભીમદેવ પ્રથમ",
+        "મૂળરાજ સોલંકી",
+        "કુમારપાળ",
+        "વનરાજ ચાવડા"
+      ],
+      "correctAnswer": "B",
+      "subject": "gujarat-history",
+      "topic": "સોલંકી યુગ",
+      "difficulty": "medium",
+      "explanation": "મૂળરાજ પહેલાએ અણહિલવાડ પાટણમાં સોલંકી સત્તા સ્થાપી.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાતનો ઇતિહાસ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-history-006",
+      "question": "૧૯૨૮ ના બારડોલી સત્યાગ્રહનું નેતૃત્વ કોણે કર્યું?",
+      "questionEn": "Who led the Bardoli Satyagraha of 1928?",
+      "options": [
+        "વલ્લભભાઈ પટેલ",
+        "મહાદેવ દેસાઈ",
+        "ઇન્દુલાલ યાજ્ઞિક",
+        "રવિશંકર મહારાજ"
+      ],
+      "correctAnswer": "A",
+      "subject": "gujarat-history",
+      "topic": "સ્વાતંત્ર્ય ચળવળ",
+      "difficulty": "easy",
+      "explanation": "બારડોલી સત્યાગ્રહના નેતૃત્વ બાદ વલ્લભભાઈને \"સરદાર\" બિરુદ મળ્યું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: શાળા ઇતિહાસ પાઠ્યપુસ્તક",
+      "demo": true
+    }
+  ]
+}

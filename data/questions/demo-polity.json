@@ -1,0 +1,115 @@
+{
+  "bankId": "demo-polity",
+  "title": "ડેમો પ્રશ્નો — ભારતીય બંધારણ",
+  "subject": "polity",
+  "questions": [
+    {
+      "id": "demo-polity-001",
+      "question": "ભારતીય બંધારણનો કયો અનુચ્છેદ અસ્પૃશ્યતા નાબૂદ કરે છે?",
+      "questionEn": "Which Article of the Constitution abolishes untouchability?",
+      "options": [
+        "અનુચ્છેદ ૧૪",
+        "અનુચ્છેદ ૧૭",
+        "અનુચ્છેદ ૧૯",
+        "અનુચ્છેદ ૨૧"
+      ],
+      "correctAnswer": "B",
+      "subject": "polity",
+      "topic": "મૂળભૂત અધિકારો",
+      "difficulty": "easy",
+      "explanation": "અનુચ્છેદ ૧૭ અસ્પૃશ્યતા નાબૂદ કરે છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતનું બંધારણ, અનુચ્છેદ ૧૭",
+      "demo": true
+    },
+    {
+      "id": "demo-polity-002",
+      "question": "ભારતનું બંધારણ કઈ તારીખથી સંપૂર્ણ રીતે અમલમાં આવ્યું?",
+      "questionEn": "From which date did the Constitution of India come fully into force?",
+      "options": [
+        "૧૫ ઑગસ્ટ ૧૯૪૭",
+        "૨૬ નવેમ્બર ૧૯૪૯",
+        "૨૬ જાન્યુઆરી ૧૯૫૦",
+        "૨ ઑક્ટોબર ૧૯૫૦"
+      ],
+      "correctAnswer": "C",
+      "subject": "polity",
+      "topic": "બંધારણનો અમલ",
+      "difficulty": "easy",
+      "explanation": "બંધારણ ૨૬ નવેમ્બર ૧૯૪૯ ના રોજ સ્વીકારાયું અને ૨૬ જાન્યુઆરી ૧૯૫૦ થી અમલમાં આવ્યું.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતનું બંધારણ, અનુચ્છેદ ૩૯૪",
+      "demo": true
+    },
+    {
+      "id": "demo-polity-003",
+      "question": "બંધારણની મુસદ્દા (ડ્રાફ્ટિંગ) સમિતિના અધ્યક્ષ કોણ હતા?",
+      "questionEn": "Who chaired the Drafting Committee of the Constitution?",
+      "options": [
+        "ડૉ. ભીમરાવ આંબેડકર",
+        "ડૉ. રાજેન્દ્ર પ્રસાદ",
+        "જવાહરલાલ નેહરુ",
+        "સરદાર વલ્લભભાઈ પટેલ"
+      ],
+      "correctAnswer": "A",
+      "subject": "polity",
+      "topic": "બંધારણ સભા",
+      "difficulty": "easy",
+      "explanation": "મુસદ્દા સમિતિના અધ્યક્ષ ડૉ. ભીમરાવ આંબેડકર હતા.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: બંધારણ સભાની કાર્યવાહી",
+      "demo": true
+    },
+    {
+      "id": "demo-polity-004",
+      "question": "લોકસભાના સભ્ય બનવા માટે ઓછામાં ઓછી ઉંમર કેટલી હોવી જોઈએ?",
+      "questionEn": "What is the minimum age to become a member of the Lok Sabha?",
+      "options": [
+        "૧૮ વર્ષ",
+        "૨૧ વર્ષ",
+        "૩૦ વર્ષ",
+        "૨૫ વર્ષ"
+      ],
+      "correctAnswer": "D",
+      "subject": "polity",
+      "topic": "સંસદ",
+      "difficulty": "medium",
+      "explanation": "અનુચ્છેદ ૮૪ મુજબ લોકસભા માટે ઓછામાં ઓછી ૨૫ વર્ષની ઉંમર જરૂરી છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતનું બંધારણ, અનુચ્છેદ ૮૪",
+      "demo": true
+    },
+    {
+      "id": "demo-polity-005",
+      "question": "બંધારણીય ઇલાજનો અધિકાર કયા અનુચ્છેદમાં છે?",
+      "questionEn": "Which Article provides the Right to Constitutional Remedies?",
+      "options": [
+        "અનુચ્છેદ ૨૫",
+        "અનુચ્છેદ ૩૨",
+        "અનુચ્છેદ ૪૪",
+        "અનુચ્છેદ ૫૧"
+      ],
+      "correctAnswer": "B",
+      "subject": "polity",
+      "topic": "મૂળભૂત અધિકારો",
+      "difficulty": "medium",
+      "explanation": "અનુચ્છેદ ૩૨ મૂળભૂત અધિકારોના અમલ માટે સર્વોચ્ચ અદાલતમાં જવાનો અધિકાર આપે છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતનું બંધારણ, અનુચ્છેદ ૩૨",
+      "demo": true
+    },
+    {
+      "id": "demo-polity-006",
+      "question": "કયા બંધારણીય સુધારાથી પંચાયતી રાજને બંધારણીય દરજ્જો મળ્યો?",
+      "questionEn": "Which amendment gave constitutional status to Panchayati Raj?",
+      "options": [
+        "૪૨મો",
+        "૪૪મો",
+        "૭૩મો",
+        "૮૬મો"
+      ],
+      "correctAnswer": "C",
+      "subject": "polity",
+      "topic": "પંચાયતી રાજ",
+      "difficulty": "medium",
+      "explanation": "૭૩મા સુધારા (૧૯૯૨) થી ભાગ ૯ ઉમેરાયો.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: બંધારણ (૭૩મો સુધારો) અધિનિયમ, ૧૯૯૨",
+      "demo": true
+    }
+  ]
+}

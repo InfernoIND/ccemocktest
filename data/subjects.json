@@ -1,0 +1,40 @@
+{
+  "subjects": [
+    {
+      "id": "maths",
+      "name": "ગણિત"
+    },
+    {
+      "id": "reasoning",
+      "name": "તાર્કિક ક્ષમતા"
+    },
+    {
+      "id": "polity",
+      "name": "ભારતીય બંધારણ"
+    },
+    {
+      "id": "indian-history",
+      "name": "ભારતનો ઇતિહાસ"
+    },
+    {
+      "id": "gujarat-history",
+      "name": "ગુજરાતનો ઇતિહાસ"
+    },
+    {
+      "id": "indian-geography",
+      "name": "ભારતનું ભૂગોળ"
+    },
+    {
+      "id": "gujarat-geography",
+      "name": "ગુજરાતનું ભૂગોળ"
+    },
+    {
+      "id": "gk",
+      "name": "સામાન્ય જ્ઞાન"
+    },
+    {
+      "id": "current-affairs",
+      "name": "વર્તમાન પ્રવાહો"
+    }
+  ]
+}
