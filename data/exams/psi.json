@@ -1,0 +1,51 @@
+{
+  "id": "psi",
+  "name": "ગુજરાત પી.એસ.આઈ. (PSI)",
+  "nameEn": "Gujarat PSI",
+  "patternStatus": "custom",
+  "patternSource": null,
+  "language": "gu",
+  "totalQuestions": 30,
+  "durationMinutes": 30,
+  "totalMarks": 30,
+  "positiveMarks": 1,
+  "negativeMarks": 0.25,
+  "shuffleQuestions": true,
+  "questionBanks": [
+    "*"
+  ],
+  "distribution": [
+    {
+      "subject": "reasoning",
+      "questions": 6
+    },
+    {
+      "subject": "maths",
+      "questions": 6
+    },
+    {
+      "subject": "polity",
+      "questions": 4
+    },
+    {
+      "subject": "indian-history",
+      "questions": 3
+    },
+    {
+      "subject": "gujarat-history",
+      "questions": 3
+    },
+    {
+      "subject": "gujarat-geography",
+      "questions": 2
+    },
+    {
+      "subject": "gk",
+      "questions": 3
+    },
+    {
+      "subject": "current-affairs",
+      "questions": 3
+    }
+  ]
+}

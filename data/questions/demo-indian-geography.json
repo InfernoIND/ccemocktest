@@ -1,0 +1,115 @@
+{
+  "bankId": "demo-indian-geography",
+  "title": "ડેમો પ્રશ્નો — ભારતનું ભૂગોળ",
+  "subject": "indian-geography",
+  "questions": [
+    {
+      "id": "demo-indian-geography-001",
+      "question": "ક્ષેત્રફળની દૃષ્ટિએ ભારતનું સૌથી મોટું રાજ્ય કયું છે?",
+      "questionEn": "Which is the largest State of India by area?",
+      "options": [
+        "મધ્ય પ્રદેશ",
+        "મહારાષ્ટ્ર",
+        "રાજસ્થાન",
+        "ઉત્તર પ્રદેશ"
+      ],
+      "correctAnswer": "C",
+      "subject": "indian-geography",
+      "topic": "રાજ્યો",
+      "difficulty": "easy",
+      "explanation": "રાજસ્થાનનું ક્ષેત્રફળ આશરે ૩.૪૨ લાખ ચો.કિમી છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-indian-geography-002",
+      "question": "કર્કવૃત્ત ભારતનાં કેટલાં રાજ્યોમાંથી પસાર થાય છે?",
+      "questionEn": "Through how many Indian States does the Tropic of Cancer pass?",
+      "options": [
+        "૮",
+        "૬",
+        "૭",
+        "૯"
+      ],
+      "correctAnswer": "A",
+      "subject": "indian-geography",
+      "topic": "અક્ષાંશ-રેખાંશ",
+      "difficulty": "medium",
+      "explanation": "ગુજરાત, રાજસ્થાન, મધ્ય પ્રદેશ, છત્તીસગઢ, ઝારખંડ, પશ્ચિમ બંગાળ, ત્રિપુરા અને મિઝોરમ.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-indian-geography-003",
+      "question": "ભારતની ભૂમિ પર વહેતા પ્રવાહની લંબાઈ મુજબ સૌથી લાંબી નદી કઈ છે?",
+      "questionEn": "Which river has the longest course within India?",
+      "options": [
+        "ગોદાવરી",
+        "ગંગા",
+        "યમુના",
+        "નર્મદા"
+      ],
+      "correctAnswer": "B",
+      "subject": "indian-geography",
+      "topic": "નદીઓ",
+      "difficulty": "easy",
+      "explanation": "ભારતમાં ગંગાની લંબાઈ આશરે ૨૫૦૦ કિમી છે, જે સૌથી વધુ છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-indian-geography-004",
+      "question": "સાંભર સરોવર કયા રાજ્યમાં આવેલું છે?",
+      "questionEn": "In which State is Sambhar Lake located?",
+      "options": [
+        "ગુજરાત",
+        "પંજાબ",
+        "ઓડિશા",
+        "રાજસ્થાન"
+      ],
+      "correctAnswer": "D",
+      "subject": "indian-geography",
+      "topic": "સરોવરો",
+      "difficulty": "easy",
+      "explanation": "સાંભર રાજસ્થાનમાં આવેલું ખારા પાણીનું સરોવર છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-indian-geography-005",
+      "question": "ભારતનો પ્રમાણ સમય કયા રેખાંશ પર આધારિત છે?",
+      "questionEn": "Indian Standard Time is based on which longitude?",
+      "options": [
+        "૬૮.૫° પૂર્વ",
+        "૭૨.૫° પૂર્વ",
+        "૮૨.૫° પૂર્વ",
+        "૯૭.૫° પૂર્વ"
+      ],
+      "correctAnswer": "C",
+      "subject": "indian-geography",
+      "topic": "અક્ષાંશ-રેખાંશ",
+      "difficulty": "medium",
+      "explanation": "ભારતીય પ્રમાણ સમય ૮૨°૩૦′ પૂર્વ રેખાંશ પર આધારિત છે (UTC +૫:૩૦).",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-indian-geography-006",
+      "question": "સુંદરવનનો ભારતીય ભાગ કયા રાજ્યમાં છે?",
+      "questionEn": "The Indian part of the Sundarbans lies in which State?",
+      "options": [
+        "આસામ",
+        "પશ્ચિમ બંગાળ",
+        "ઓડિશા",
+        "કેરળ"
+      ],
+      "correctAnswer": "B",
+      "subject": "indian-geography",
+      "topic": "વનસ્પતિ",
+      "difficulty": "easy",
+      "explanation": "સુંદરવન ગંગા-બ્રહ્મપુત્રના મુખત્રિકોણ પ્રદેશમાં, ભારતમાં પશ્ચિમ બંગાળમાં છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ભારતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    }
+  ]
+}

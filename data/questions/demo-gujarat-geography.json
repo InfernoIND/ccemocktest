@@ -1,0 +1,115 @@
+{
+  "bankId": "demo-gujarat-geography",
+  "title": "ડેમો પ્રશ્નો — ગુજરાતનું ભૂગોળ",
+  "subject": "gujarat-geography",
+  "questions": [
+    {
+      "id": "demo-gujarat-geography-001",
+      "question": "ગુજરાતનું સૌથી ઊંચું શિખર કયું છે?",
+      "questionEn": "Which is the highest peak of Gujarat?",
+      "options": [
+        "પાવાગઢ",
+        "સાપુતારા",
+        "ચોટીલા",
+        "ગોરખનાથ (ગિરનાર)"
+      ],
+      "correctAnswer": "D",
+      "subject": "gujarat-geography",
+      "topic": "પર્વતો",
+      "difficulty": "medium",
+      "explanation": "ગિરનાર પર્વતનું ગોરખનાથ શિખર ગુજરાતનું સૌથી ઊંચું શિખર છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-geography-002",
+      "question": "સરદાર સરોવર બંધ કઈ નદી પર બાંધવામાં આવ્યો છે?",
+      "questionEn": "On which river is the Sardar Sarovar Dam built?",
+      "options": [
+        "નર્મદા",
+        "તાપી",
+        "સાબરમતી",
+        "મહી"
+      ],
+      "correctAnswer": "A",
+      "subject": "gujarat-geography",
+      "topic": "નદી યોજના",
+      "difficulty": "easy",
+      "explanation": "સરદાર સરોવર બંધ નર્મદા નદી પર એકતા નગર (કેવડિયા) પાસે છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-geography-003",
+      "question": "ક્ષેત્રફળની દૃષ્ટિએ ગુજરાતનો સૌથી મોટો જિલ્લો કયો છે?",
+      "questionEn": "Which is the largest district of Gujarat by area?",
+      "options": [
+        "બનાસકાંઠા",
+        "કચ્છ",
+        "જામનગર",
+        "સુરેન્દ્રનગર"
+      ],
+      "correctAnswer": "B",
+      "subject": "gujarat-geography",
+      "topic": "જિલ્લાઓ",
+      "difficulty": "easy",
+      "explanation": "કચ્છ ગુજરાતનો સૌથી મોટો જિલ્લો છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-geography-004",
+      "question": "એશિયાઈ સિંહ માટે જાણીતો રાષ્ટ્રીય ઉદ્યાન કયો છે?",
+      "questionEn": "Which national park is known for the Asiatic lion?",
+      "options": [
+        "વેળાવદર",
+        "વાંસદા",
+        "ગીર",
+        "મરીન નેશનલ પાર્ક"
+      ],
+      "correctAnswer": "C",
+      "subject": "gujarat-geography",
+      "topic": "અભયારણ્ય",
+      "difficulty": "easy",
+      "explanation": "ગીર રાષ્ટ્રીય ઉદ્યાન એશિયાઈ સિંહનું કુદરતી નિવાસસ્થાન છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાત વન વિભાગ",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-geography-005",
+      "question": "સાપુતારા ગિરિમથક કયા જિલ્લામાં આવેલું છે?",
+      "questionEn": "In which district is the Saputara hill station?",
+      "options": [
+        "વલસાડ",
+        "નવસારી",
+        "નર્મદા",
+        "ડાંગ"
+      ],
+      "correctAnswer": "D",
+      "subject": "gujarat-geography",
+      "topic": "ગિરિમથક",
+      "difficulty": "easy",
+      "explanation": "સાપુતારા ડાંગ જિલ્લામાં આવેલું છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    },
+    {
+      "id": "demo-gujarat-geography-006",
+      "question": "નીચેનામાંથી કયું અક્ષાંશવૃત્ત ગુજરાતમાંથી પસાર થાય છે?",
+      "questionEn": "Which of these latitudes passes through Gujarat?",
+      "options": [
+        "વિષુવવૃત્ત",
+        "કર્કવૃત્ત",
+        "મકરવૃત્ત",
+        "આર્કટિક વૃત્ત"
+      ],
+      "correctAnswer": "B",
+      "subject": "gujarat-geography",
+      "topic": "અક્ષાંશ-રેખાંશ",
+      "difficulty": "easy",
+      "explanation": "કર્કવૃત્ત ઉત્તર ગુજરાતમાંથી પસાર થાય છે.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગુજરાતની ભૂગોળ પાઠ્યપુસ્તક",
+      "demo": true
+    }
+  ]
+}

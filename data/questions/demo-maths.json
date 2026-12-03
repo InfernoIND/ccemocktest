@@ -1,0 +1,115 @@
+{
+  "bankId": "demo-maths",
+  "title": "ડેમો પ્રશ્નો — ગણિત",
+  "subject": "maths",
+  "questions": [
+    {
+      "id": "demo-maths-001",
+      "question": "૮૦૦ ના ૧૫% કેટલા થાય?",
+      "questionEn": "What is 15% of 800?",
+      "options": [
+        "૧૦૦",
+        "૧૨૦",
+        "૧૪૦",
+        "૧૬૦"
+      ],
+      "correctAnswer": "B",
+      "subject": "maths",
+      "topic": "ટકાવારી",
+      "difficulty": "easy",
+      "explanation": "૮૦૦ × ૧૫ ÷ ૧૦૦ = ૧૨૦.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગણતરી",
+      "demo": true
+    },
+    {
+      "id": "demo-maths-002",
+      "question": "₹૫૦૦ માં ખરીદેલી વસ્તુ ₹૬૦૦ માં વેચતાં કેટલા ટકા નફો થાય?",
+      "questionEn": "An article bought for ₹500 is sold for ₹600. What is the profit percentage?",
+      "options": [
+        "૧૦%",
+        "૧૫%",
+        "૨૦%",
+        "૨૫%"
+      ],
+      "correctAnswer": "C",
+      "subject": "maths",
+      "topic": "નફો-ખોટ",
+      "difficulty": "easy",
+      "explanation": "નફો = ₹૧૦૦. નફાના ટકા = ૧૦૦ ÷ ૫૦૦ × ૧૦૦ = ૨૦%.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગણતરી",
+      "demo": true
+    },
+    {
+      "id": "demo-maths-003",
+      "question": "₹૨૦૦૦ નું વાર્ષિક ૫% લેખે ૩ વર્ષનું સાદું વ્યાજ કેટલું થાય?",
+      "questionEn": "Find the simple interest on ₹2000 at 5% per annum for 3 years.",
+      "options": [
+        "₹૩૦૦",
+        "₹૨૦૦",
+        "₹૩૫૦",
+        "₹૪૦૦"
+      ],
+      "correctAnswer": "A",
+      "subject": "maths",
+      "topic": "સાદું વ્યાજ",
+      "difficulty": "easy",
+      "explanation": "સાદું વ્યાજ = ૨૦૦૦ × ૫ × ૩ ÷ ૧૦૦ = ₹૩૦૦.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગણતરી",
+      "demo": true
+    },
+    {
+      "id": "demo-maths-004",
+      "question": "૧૦, ૨૦, ૩૦, ૪૦ અને ૫૦ ની સરાસરી કેટલી?",
+      "questionEn": "Find the average of 10, 20, 30, 40 and 50.",
+      "options": [
+        "૨૫",
+        "૩૫",
+        "૪૦",
+        "૩૦"
+      ],
+      "correctAnswer": "D",
+      "subject": "maths",
+      "topic": "સરાસરી",
+      "difficulty": "easy",
+      "explanation": "સરવાળો ૧૫૦ ÷ ૫ = ૩૦.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગણતરી",
+      "demo": true
+    },
+    {
+      "id": "demo-maths-005",
+      "question": "૧૫૦ મીટર લાંબી ટ્રેન ૫૪ કિમી/કલાકની ઝડપે એક થાંભલાને કેટલા સમયમાં પસાર કરશે?",
+      "questionEn": "How long does a 150 m train at 54 km/h take to pass a pole?",
+      "options": [
+        "૮ સેકન્ડ",
+        "૧૦ સેકન્ડ",
+        "૧૨ સેકન્ડ",
+        "૧૫ સેકન્ડ"
+      ],
+      "correctAnswer": "B",
+      "subject": "maths",
+      "topic": "સમય અને અંતર",
+      "difficulty": "medium",
+      "explanation": "૫૪ કિમી/કલાક = ૧૫ મી/સે. સમય = ૧૫૦ ÷ ૧૫ = ૧૦ સેકન્ડ.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગણતરી",
+      "demo": true
+    },
+    {
+      "id": "demo-maths-006",
+      "question": "૧૨ અને ૧૮ નો લઘુત્તમ સામાન્ય અવયવી (લ.સા.અ.) કયો છે?",
+      "questionEn": "What is the LCM of 12 and 18?",
+      "options": [
+        "૬",
+        "૨૪",
+        "૩૬",
+        "૭૨"
+      ],
+      "correctAnswer": "C",
+      "subject": "maths",
+      "topic": "લ.સા.અ.",
+      "difficulty": "easy",
+      "explanation": "૧૨ = ૨²×૩, ૧૮ = ૨×૩². લ.સા.અ. = ૨²×૩² = ૩૬.",
+      "source": "ડેમો પ્રશ્ન (સત્તાવાર PYQ નથી) · સંદર્ભ: ગણતરી",
+      "demo": true
+    }
+  ]
+}
